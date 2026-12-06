@@ -170,6 +170,13 @@
       "precio": "$7.500",
       "imagen": "/img/f5ff0cd4-d880-4253-8c2d-6e242bde7a94.jpeg",
       "descripcion": "Souvenirs en vasos imperial elegante, delicado para cualquier acontecimiento "
+    },
+    {
+      "visible": true,
+      "nombre": "centro",
+      "precio": "4",
+      "descripcion": "centro de ,esa",
+      "imagen": "/img/whatsapp-image-2026-09-10-at-2.38.33-pm-1-.jpeg"
     }
   ]
 }
