@@ -177,6 +177,12 @@
       "precio": "$35.000",
       "descripcion": "Centro de mesa personalizado ",
       "imagen": "/img/15f0427d-1ecd-4e50-9d00-2ba30aaee569.png"
+    },
+    {
+      "visible": true,
+      "nombre": "Centro de mesa  florero",
+      "precio": "$10.000",
+      "imagen": "/img/13605f70-a646-46c1-82fc-4714c7c66a1e.png"
     }
   ]
 }
