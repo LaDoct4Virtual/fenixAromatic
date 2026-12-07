@@ -183,6 +183,13 @@
       "nombre": "Centro de mesa  florero",
       "precio": "$10.000",
       "imagen": "/img/13605f70-a646-46c1-82fc-4714c7c66a1e.png"
+    },
+    {
+      "visible": true,
+      "nombre": "Velas corona ",
+      "precio": "&6.500",
+      "descripcion": "Corona personalizada en cajita transparente , color y fragancia a elección ",
+      "imagen": "/img/2b295b03-82c5-495e-874a-f3e19cbd35ee.png"
     }
   ]
 }
